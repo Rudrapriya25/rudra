@@ -1,0 +1,23 @@
+import React from "react";
+import './Header.css';
+
+export const Header = () => {
+  return (
+    <div className="Header">
+      <img 
+        src="https://1000logos.net/wp-content/uploads/2016/10/Apple-Logo.png" 
+
+        alt="Apple Logo"
+        width="150"/>
+        <nav className="menuHeader">
+            <ul className="ulHeader">
+            <li>store</li>
+            <li>ipad</li>
+            <li>watch</li><li>iphone</li>
+            <li>iTV</li>
+            </ul>
+        </nav>
+      
+    </div>
+  );
+};
